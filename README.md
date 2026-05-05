@@ -11,3 +11,4 @@ This is a Vite + React + Tailwind landing page project.
 ## Important
 The form modal currently needs to be connected to Stripe/Spark/CRM before sending traffic.
 Replace `Logo Reverse.png` and `Theros.jpg` with uploaded assets in the public folder, or update the image paths.
+trigger deploy
